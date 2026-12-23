@@ -1,0 +1,10 @@
+name: ara3945
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coverage Planner — financial planner for personal insurance with adjustable goals, deadlines and priorities (ARA 3945, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3945:
+    main: src/main.cr
